@@ -15,7 +15,7 @@
 
 ## Senbrino는 무엇인가
 
-Senbrino는 [Going](https://github.com/going-kr)에서 만드는 산업용 아두이노 PLC 개발 도구입니다. PLC 엔지니어에게 익숙한 래더(LD)로 프로그램을 작성하면 Senbrino가 Arduino C++ 코드를 생성해서 컴파일하고 보드에 업로드합니다. 업로드에 쓴 시리얼 연결로 실시간 모니터링과 진단까지 할 수 있습니다. 자사 보드인 GO-RP2040-CB08과 GO-LINK 확장 모듈을 기본 지원하고, Arduino Due, Mega2560, Raspberry Pi Pico 같은 범용 보드도 보드 패키지를 붙여서 쓸 수 있습니다.
+Senbrino는 [Going](https://github.com/going-kr)에서 만드는 산업용 아두이노 PLC 개발 도구입니다. PLC 엔지니어에게 익숙한 래더(LD)로 프로그램을 작성하면 Senbrino가 Arduino C++ 코드를 생성해서 컴파일하고 보드에 업로드합니다. 업로드에 쓴 시리얼 연결로 실시간 모니터링과 진단까지 할 수 있습니다. 자사 보드인 GO-RP2040-CB08과 GO-LINK 확장 모듈, 그리고 컴팩트 모델 GO-Pico-IO8R을 기본 지원하고, Arduino Due, Mega2560, Raspberry Pi Pico 같은 범용 보드도 보드 패키지를 붙여서 쓸 수 있습니다.
 
 <p align="center"><img src="docs/images/ladder.png" width="900" alt="래더 편집기"/></p>
 
@@ -64,6 +64,7 @@ Senbrino에는 MCP 서버가 내장되어 있어서, Claude Code나 Codex 같은
 | 보드 | 비고 |
 |---|---|
 | **GO-RP2040-CB08** (Going) | 자사 메인보드. IN 4 · OUT 4 · ADC 2 · DAC 2, 이더넷(W5500), CH1/CH2 시리얼, ID 로터리 스위치, EEPROM 유지 메모리, GO-LINK 확장 모듈(RY08 릴레이 출력, IN08 입력 등) |
+| **GO-Pico-IO8R** (Going) | 자사 컴팩트 보드. IN 4(포토커플러 절연, DC9~24V) · OUT 4(릴레이 접점, AC250V/DC30V 5A) · ADC 2(12bit), CH1 RS232C, CH2 RS485, ID 로터리 스위치. 이더넷·확장 모듈·유지 메모리는 없어 Modbus RTU 전용 |
 | Arduino Due | 표준 이더넷 쉴드, 12bit ADC/DAC |
 | Arduino Mega2560 | 표준 이더넷 쉴드, 내장 EEPROM 유지 메모리 |
 | Raspberry Pi Pico | W5500 모듈 |

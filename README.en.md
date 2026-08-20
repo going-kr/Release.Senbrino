@@ -15,7 +15,7 @@ This repository distributes installers and auto-update artifacts only. The sourc
 
 ## What is Senbrino
 
-Senbrino is [Going](https://github.com/going-kr)'s industrial Arduino-PLC toolchain. You write your program in ladder logic (LD), the notation PLC engineers already know, and Senbrino generates the Arduino C++, compiles it, and uploads it to the board. The same serial link then carries live monitoring and diagnostics. Going's own GO-RP2040-CB08 board and GO-LINK expansion modules are supported out of the box, and generic boards such as the Arduino Due, Mega2560 and Raspberry Pi Pico can be added through board packages.
+Senbrino is [Going](https://github.com/going-kr)'s industrial Arduino-PLC toolchain. You write your program in ladder logic (LD), the notation PLC engineers already know, and Senbrino generates the Arduino C++, compiles it, and uploads it to the board. The same serial link then carries live monitoring and diagnostics. Going's own GO-RP2040-CB08 board with its GO-LINK expansion modules, along with the compact GO-Pico-IO8R, are supported out of the box, and generic boards such as the Arduino Due, Mega2560 and Raspberry Pi Pico can be added through board packages.
 
 <p align="center"><img src="docs/images/ladder.png" width="900" alt="Ladder editor"/></p>
 
@@ -64,6 +64,7 @@ Senbrino has a built-in MCP server, which lets AI coding tools such as Claude Co
 | Board | Notes |
 |---|---|
 | **GO-RP2040-CB08** (Going) | Going's main board. IN 4 · OUT 4 · ADC 2 · DAC 2, Ethernet (W5500), CH1/CH2 serial, ID rotary switch, EEPROM retentive memory, GO-LINK expansion modules (RY08 relay output, IN08 input, and more) |
+| **GO-Pico-IO8R** (Going) | Going's compact board. IN 4 (opto-isolated, DC 9–24 V) · OUT 4 (relay contacts, AC 250 V / DC 30 V, 5 A) · ADC 2 (12-bit), CH1 RS232C, CH2 RS485, ID rotary switch. No Ethernet, expansion modules or retentive memory, so Modbus RTU only |
 | Arduino Due | Standard Ethernet shield, 12-bit ADC/DAC |
 | Arduino Mega2560 | Standard Ethernet shield, built-in EEPROM retentive memory |
 | Raspberry Pi Pico | W5500 module |
