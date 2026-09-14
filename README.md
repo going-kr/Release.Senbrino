@@ -5,7 +5,7 @@
 <h1 align="center">Senbrino PLC</h1>
 <p align="center">아두이노 호환 보드를 <b>PLC처럼</b> 쓰게 해주는 래더 개발 환경</p>
 <p align="center">
-  <a href="https://github.com/going-kr/Release.Senbrino/releases/latest"><b>⬇ Senbrino-win-Setup.exe 내려받기</b></a>
+  <a href="https://github.com/going-kr/Release.Senbrino/releases/latest"><b>⬇ Senbrino-win-Setup.exe 내려받기</b></a> &nbsp;·&nbsp; <a href="https://intosen.com/senbrino/"><b>제품 페이지</b></a>
   &nbsp;·&nbsp; Windows 10/11 x64 &nbsp;·&nbsp; 한국어 / English UI
 </p>
 

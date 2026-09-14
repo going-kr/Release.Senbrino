@@ -5,7 +5,7 @@
 <h1 align="center">Senbrino PLC</h1>
 <p align="center">A ladder-logic development environment that turns Arduino-compatible boards into a <b>PLC</b></p>
 <p align="center">
-  <a href="https://github.com/going-kr/Release.Senbrino/releases/latest"><b>⬇ Download Senbrino-win-Setup.exe</b></a>
+  <a href="https://github.com/going-kr/Release.Senbrino/releases/latest"><b>⬇ Download Senbrino-win-Setup.exe</b></a> &nbsp;·&nbsp; <a href="https://intosen.com/senbrino/"><b>Product page</b></a>
   &nbsp;·&nbsp; Windows 10/11 x64 &nbsp;·&nbsp; Korean / English UI
 </p>
 
